@@ -1,0 +1,1 @@
+Prosty serwer DHCP trzymający obrazy do netbootu po naszym PXE, zawierałby obrazy których nie da się pobrać bezpośrednio z sieci. 
