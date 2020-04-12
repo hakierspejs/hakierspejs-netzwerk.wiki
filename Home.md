@@ -4,3 +4,5 @@ Witajcie na hakierspejs-netzwerk, czyli planie kijwieiloletnim na sieć w lokalu
 # Indeks
 * [[Plan]]
 * [[PXE]]
+* [[DHCP]]
+* [[DNS]]
