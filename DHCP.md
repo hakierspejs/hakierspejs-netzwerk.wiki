@@ -1,0 +1,1 @@
+DHCP jest wymagane do działania PXE i będzie działać na tej samej maszynie, co PXE.
