@@ -1,0 +1,1 @@
+Dzięki lokalnemu DNSowi nie będziemy musieli podawać do SSH itd. IP tylko będziemy w stanie po samym hostname połączyć się do maszyny. 
