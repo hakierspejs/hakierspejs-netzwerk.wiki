@@ -6,3 +6,4 @@ Witajcie na hakierspejs-netzwerk, czyli planie kijwieiloletnim na sieć w lokalu
 * [[PXE]]
 * [[DHCP]]
 * [[DNS]]
+* [[Hakierspejs Image Storage]]
