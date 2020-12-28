@@ -1,1 +1,1 @@
-DHCP jest wymagane do działania PXE i będzie działać na tej samej maszynie, co PXE.
+DHCP działa na pfSensie na IP 10.14.22.1, schemat sieci opisany jest w [[Adresacja IP]]
