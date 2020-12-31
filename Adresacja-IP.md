@@ -10,9 +10,8 @@ Przeznaczenie adresacji:
   - 10.14.22.3 – ramowy-zgred (down z powodu awarii)
   - 10.14.22.4 – 3com
 * 10.14.22.10 – 10.14.22.19 – lokalne usługi:
-  - 10.14.22.10 - temp (hs-rpi0)
+  - 10.14.22.10 - temp, at (hs-rpi0)
   - 10.14.22.11 - homeassistant (hs-rpi1)
-  - 10.14.22.12 - at (hs-rpi2)
   - ~~10.14.22.13 - zamek (tasmota)~~ down
   - 10.14.22.14 - mikrotik
   - 10.14.22.15 – blade-test (Ubuntu na blade1, hostuje wirtualkę z testową IPĄ oraz dockera z produkcyjnym reverse proxy na nginxie i testowo postawioną giteą)
