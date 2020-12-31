@@ -15,6 +15,8 @@ Przeznaczenie adresacji:
   - 10.14.22.12 - at (hs-rpi2)
   - ~~10.14.22.13 - zamek (tasmota)~~ down
   - 10.14.22.14 - mikrotik
+  - 10.14.22.15 – blade-test (Ubuntu na blade1, hostuje wirtualkę z testową IPĄ oraz dockera z produkcyjnym reverse proxy na nginxie i testowo postawioną giteą)
+  - 10.14.22.16 – big-chungus-cmc (CMC – zarządzanie chassis Della z blade'ami)
 * 10.14.22.20 – 10.14.22.245 – DHCP
 
 ### OpenVPN
