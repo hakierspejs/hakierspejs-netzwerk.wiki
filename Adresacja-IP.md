@@ -7,7 +7,7 @@ Przeznaczenie adresacji:
 * 10.14.22.1 – 10.14.22.9 – infra sieciowa:
   - 10.14.22.1 – centralka
   - ~~10.14.22.2 - wiadro~~ down
-  - 10.14.22.3 – ramowy-zgred (down z powodu awarii)
+  - ~~10.14.22.3 – ramowy-zgred~~ (raczej down, prawdopodobne uszkodzenie płyty, nie daje oznak życia)
   - 10.14.22.4 – 3com
 * 10.14.22.10 – 10.14.22.19 – lokalne usługi:
   - 10.14.22.10 - temp, at (hs-rpi0)
