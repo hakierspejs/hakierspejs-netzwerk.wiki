@@ -19,7 +19,7 @@ Przeznaczenie adresacji:
   - 10.14.22.17 – mediasrv
   - 10.14.22.18 – drukarka (nowy hp)
   - 10.14.22.19 – pi 0 od ata (Beniamina)
-* 10.14.22.20 – 10.14.22.245 – DHCP
+* 10.14.22.20 – 10.14.22.128 – DHCP
 
 ### OpenVPN
 * 10.21.37.0/24
