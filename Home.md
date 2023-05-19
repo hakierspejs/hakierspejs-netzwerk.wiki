@@ -7,3 +7,4 @@ Witajcie na hakierspejs-netzwerk, czyli planie kijwieiloletnim na sieć w lokalu
 * [[DHCP]]
 * [[DNS]]
 * [[Hakierspejs Image Storage]]
+* [[Termometr]]
