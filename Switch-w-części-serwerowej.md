@@ -1,3 +1,7 @@
+***
+**Nieaktualne, switch był prywatną własnością osoby niebędącej już członkiem i został zabrany**
+***
+
 3Com SuperStack 3226
 
 ## Procedura resetu hasła
