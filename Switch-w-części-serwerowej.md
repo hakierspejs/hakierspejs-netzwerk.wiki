@@ -1,5 +1,7 @@
 ***
 **Nieaktualne, switch był prywatną własnością osoby niebędącej już członkiem i został zabrany**
+
+W racku używany jest inny switch
 ***
 
 3Com SuperStack 3226
